@@ -1,0 +1,70 @@
+.tastify-footer { 
+    background: #fff; 
+    border-top: 1px solid var(--line); 
+    padding: 48px 64px 20px; 
+    margin-top: 48px; 
+}
+.footer-grid { 
+    display: grid; 
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr; 
+    gap: 32px; 
+    max-width: 1140px; 
+    margin: 0 auto 32px; 
+}
+.footer-brand-head { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    margin-bottom: 12px; 
+}
+.footer-brand p { 
+    color: var(--muted); 
+    font-size: 13px; 
+    max-width: 240px; 
+    margin-bottom: 16px; 
+}
+.social-links { 
+    display: flex; 
+    gap: 10px; 
+}
+.soc-dot { 
+    width: 32px; 
+    height: 32px; 
+    border-radius: 50%; 
+    display: inline-flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: #fff; 
+    font-weight: bold; 
+    font-size: 14px; 
+}
+.soc-dot.fb { 
+    background: #3b5998; 
+}
+.soc-dot.ig { 
+    background: #e1306c; 
+}
+.soc-dot.tt { 
+    background: #000; 
+}
+.footer-col { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 8px; 
+}
+.footer-col h4 { 
+    font-size: 16px; 
+    color: var(--navy); 
+    margin-bottom: 4px; 
+}
+.footer-col a { 
+    font-size: 13px; 
+    color: #3b82f6; 
+}
+.footer-bottom { 
+    border-top: 1px solid var(--line); 
+    padding-top: 16px; 
+    text-align: center; 
+    font-size: 12px; 
+    color: #93c5fd; 
+}
