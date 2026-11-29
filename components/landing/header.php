@@ -8,11 +8,11 @@ $authUser = getAuthUser();
   </a>
 
   <nav class="tastify-nav-links">
-    <a href="/index.php" class="active">HOME</a>
-    <a href="/index.php#restaurants">RESTAURANT</a>
-    <a href="/index.php#trending">MENU</a>
-    <a href="/index.php#features">CHALLENGES</a>
-    <a href="/pages/menus/index.php">FOOD POINTS</a>
+    <a href="/index.php" class="<?= ($currentUri === '/' || strpos($currentUri, 'index.php') !== false) ? 'active' : '' ?>">HOME</a>
+    <a href="/pages/public/restaurants.php" class="<?= strpos($currentUri, 'restaurants.php') !== false ? 'active' : '' ?>">RESTAURANT</a>
+    <a href="/pages/public/menu-detail.php" class="<?= strpos($currentUri, 'menu-detail.php') !== false ? 'active' : '' ?>">MENU</a>
+    <a href="/pages/public/challenges.php" class="<?= strpos($currentUri, 'challenges.php') !== false ? 'active' : '' ?>">CHALLENGES</a>
+    <a href="/pages/public/food-points.php" class="<?= strpos($currentUri, 'food-points.php') !== false ? 'active' : '' ?>">FOOD POINTS</a>
   </nav>
 
   <div class="tastify-nav-icons">
